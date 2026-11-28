@@ -11,10 +11,10 @@
 
 | STT | Họ và tên | Mã học viên | Vai trò | Phần việc chính |
 |---|---|---|---|---|
-| 1 | Bùi Đặng Nhật Nguyên | 2A202603937 | Đội trưởng | Điều phối nhóm, kiến trúc & tích hợp lõi AI (spec.md, run.py) |
-| 2 | Nguyễn Hoàng Gia An | 2A202603799 | Thành viên | Thu thập bằng chứng pain & dữ liệu trạm/thời tiết Hà Nội (evidence/, data/) |
-| 3 | Trần Gia Bảo | 2A202603914 | Thành viên | Thiết kế bộ câu thử, metric & chạy đánh giá (eval/) |
-| 4 | Từ Huy Bảo | 2A202604021 | Thành viên | Mô phỏng chi phí, slide demo & video dự phòng (cost/, demo-slides.pdf) |
+| 1 | Bùi Đặng Nhật Nguyên | 2A202603937 | Đội trưởng | Lên ý tưởng & điều phối, hạ tầng VPS/CI-CD release APK, kiểm thử thiết bị, dashboard & logo (canvas.md, deploy/, mobile/, demo-slides.pdf) |
+| 2 | Nguyễn Hoàng Gia An | 2A202603799 | Thành viên | Dữ liệu trạm/thời tiết live & OSRM, sơ đồ kiến trúc, MAPPO + guardrails, chat stepper & slide (data/, docs/architecture.png, codebase/mappo_policy.py, demo-slides.pdf) |
+| 3 | Trần Gia Bảo | 2A202603914 | Thành viên | Khởi tạo ứng dụng di động 3D & giọng nói, chấm chéo độc lập đánh giá lượt 3 (mobile/, eval/README.md) |
+| 4 | Từ Huy Bảo | 2A202604021 | Thành viên | Lõi AI & workflow cố định, API v1.0.0 & front-door /converse, eval, cost, khảo sát & UX mobile (codebase/, evidence/, eval/, cost/, mobile/) |
 
 **Quy tắc điền**
 - **Lớp:** `L3A` hoặc `L3B`. **Track:** một chữ `A` (EdTech), `B` (Y tế), `C` (Du lịch), `D` (Thương mại điện tử), `E` (Tài chính) hoặc `F` (Làn khác). **Link repo:** link GitHub công khai của nhóm.
