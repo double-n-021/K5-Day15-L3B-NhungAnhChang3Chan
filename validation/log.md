@@ -6,15 +6,14 @@
 
 | Người thử (vai) | Việc giao (theo kết quả, không theo nút) | Quan sát (làm gì đầu tiên, chỗ do dự, chỗ hiểu sai) | Trích nguyên văn | Mức nghiêm trọng (cao / vừa / thấp) |
 |---|---|---|---|---|
-| | | | | |
-| | | | | |
-| | | | | |
+| Tài xế ô tô điện VinFast (ngoài nhóm, thử trực tiếp trên xe tại khu vực Vinhomes Ocean Park, Gia Lâm — có video đối chiếu thực địa) | Tìm trạm sạc gần nhất và so trực tiếp kết quả giữa app VinFast với ChargePilot, xem dẫn đường và tính chặng sạc theo pin | App VinFast hiện trạm gần nhất cách 2,2 km (373 Nguyễn Mậu Tài, Trâu Quỳ), còn ChargePilot tìm ra ngay Siêu trạm V-Green Vinhomes Ocean Park cách 0,28 km mà bác tài xác nhận có thật. **Điểm vướng quan sát được:** phiên thử nhanh (~1 phút) nên nhóm cầm máy giải thích nhiều thay vì để tài xế tự bấm từ đầu; màn hình dẫn đường chặng ngắn hiển thị `80% → 80%` chưa làm nổi bật mức pin sau sạc; bác tài cần giải thích mới hiểu phần ước lượng chặng theo pin còn lại | *"Trạm ngay đây này, đối diện bên trường của em… Đúng rồi, ở chỗ cái hồ đấy!"* · *"App này chưa có, chưa tính được cái đấy."* *(nói về app hãng chưa tính chặng sạc theo tầm pin)* | vừa |
+| Người dùng ngoài nhóm (trải nghiệm app ChargePilot và đối chiếu với Google Maps) | Mở thử màn hình tìm trạm sạc và xem cơ chế điểm thưởng Sạc Xanh (`Green Score`), so sánh trải nghiệm với Google Maps | Nhận ra ngay giao diện & thông tin của ChargePilot tập trung đúng nhu cầu xe điện hơn Google Maps; đánh giá tích cực cơ chế cộng điểm Sạc Xanh giúp khuyến khích sạc đúng khung giờ tiết kiệm năng lượng. **Hạn chế tự khai báo:** đây là phiên góp ý nhanh mang tính định tính/khen, chưa giao thêm ca khó (`pin <15%`, trạm bảo trì) để ép lộ điểm vướng thao tác | *(tóm lược theo ghi nhận trực tiếp sau phiên)*: *"App có vẻ thuần về xe điện hơn là Google Maps; phần tính điểm cho tài xế khá hay vì có thể khiến tài xế hứng thú vào việc sạc xe vào thời điểm thích hợp để hỗ trợ tiết kiệm năng lượng."* | thấp |
 
-Câu hỏi sau: *"Nếu mai không được dùng nữa, bạn thấy: rất tiếc / hơi tiếc / không sao?"* → __ / __ / __
+Câu hỏi sau: *"Nếu mai không được dùng nữa, bạn thấy: rất tiếc / hơi tiếc / không sao?"* → chưa hỏi trong 2 phiên thử nhanh (`0 / 0 / 0`, ghi trung thực — không tự điền)
 
 ## Tổng hợp
 
-- Chủ đề lặp nhiều nhất: __
-- Sửa gì trước demo (ghi `spec.md` §10): __
-- Giữ gì và vì sao: __
-- Để dành sau: __
+- **Chủ đề lặp nhiều nhất:** ChargePilot tìm trạm sát thực tế hơn so với tìm thông thường (`0,28 km` vs `2,2 km` trên app hãng; chuyên biệt xe điện hơn Google Maps), kết hợp tính chặng theo tầm pin và thưởng `Green Score` tạo động lực sạc đúng giờ — nhưng người mới dùng cần giao diện ngắn gọn, dễ hiểu ngay thông số pin/dẫn đường mà không phải nghe giải thích thêm.
+- **Sửa gì trước demo (ghi `spec.md` §10):** Các bản hoàn thiện liên tiếp sau thử nghiệm thực tế đã rút gọn câu trả lời front-door & đưa thẻ đề xuất lên đầu (`PR #11`), tinh gọn pill `Green Score` (`d0e9f03`), đơn giản hóa màn hình chính chọn `%` pin/tìm trạm gần nhất (`PR #13`), và đồng bộ điểm đón/trạm vào màn hình dẫn đường (`PR #16` · `455a419`).
+- **Giữ gì và vì sao:** Giữ tập trạm kết hợp OSM (`191` trạm) giúp phát hiện trạm `0,28 km` ngay cạnh người dùng; giữ cơ chế tính chặng sạc theo tầm pin và gợi ý `Green Score` có xác nhận người dùng (`HITL y/N`) vì đây là điểm khác biệt được cả 2 người dùng ngoài nhóm đánh giá cao.
+- **Để dành sau:** Chạy đủ `≥3` phiên chuẩn 5 nhịp (~10 phút/phiên, người dùng tự cầm máy ngay từ đầu, giao kèm tình huống khó `<15%` / trạm bảo trì và hỏi đủ câu *"rất tiếc / hơi tiếc / không sao"*); cải thiện hiển thị `%` pin ở chặng dẫn đường ngắn (`80% → 80%`); và nối dữ liệu trạng thái trụ thời gian thực V-Green.
